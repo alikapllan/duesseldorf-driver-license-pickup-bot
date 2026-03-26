@@ -30,7 +30,7 @@ HEADLESS=true
 DEBUG=false
 ```
 
-`PHONE_NUMBER` is stored there because you asked for it, but Telegram delivery uses `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID`.
+Telegram delivery uses `TELEGRAM_BOT_TOKEN` and `TELEGRAM_CHAT_ID` for sending automatic messages.
 
 ## Get your Telegram chat id
 
