@@ -1,0 +1,15 @@
+{
+  "name": "fuehrerscheinbot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Checks appointment availability for driver's license pickup at the Duesseldorf road traffic office.",
+  "scripts": {
+    "start": "node --env-file=.env src/index.js",
+    "check": "node --env-file=.env src/index.js --once",
+    "telegram:chat-id": "node --env-file=.env src/telegram-chat-id.js"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}
