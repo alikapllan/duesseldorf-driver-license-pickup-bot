@@ -64,7 +64,6 @@ Edit `.env` and change the values there.
 
 - `CHECK_INTERVAL_SECONDS`: polling interval in seconds
 - `HEADLESS`: `true` or `false`
-- `DEBUG`: when `true`, saves a screenshot and HTML dump into `debug/` if a check fails
 - `NAVIGATION_TIMEOUT_MS`: override the default 45000 ms timeout
 - `TERMINE_URL`: override the appointment URL
 - `TELEGRAM_BOT_TOKEN`: required for Telegram sending
